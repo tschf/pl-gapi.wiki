@@ -2,7 +2,7 @@ To be able to perform http(s) requests, a network ACL needs to be associated to 
 
 Sample script:
 
-```
+```sql
 DECLARE
 
  l_filename varchar2(200) := 'drive_schema_all.xml';
