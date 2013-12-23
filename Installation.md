@@ -4,4 +4,6 @@
 
 3. [Create ACL](Create ACL)
 
-4. Set up your project in the Google API Console
+4. [Install PL/JSON](Install PLJSON)
+
+5. Set up your project in the Google API Console
