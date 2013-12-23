@@ -1,3 +1,3 @@
 Welcome to the pl-gapi wiki!
 
-[Installation](Installation)
+[Installation](https://github.com/trent-/pl-gapi/wiki/Installation)
