@@ -1,4 +1,4 @@
-1. Go to https://code.google.com/apis/console/ and set up a project:
+1. Go to https://cloud.google.com/console and set up a project:
 
     ![](https://raw.github.com/trent-/pl-gapi/master/doc/images/create%20project/1_create_project.png)
 
