@@ -6,4 +6,4 @@
 
 4. [Install this API](Install PLGAPI)
 
-5. Set up your project in the Google API Console
+5. [Set up your project in the Google API Console](Add Project to Google API Console)
