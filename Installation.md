@@ -1,6 +1,6 @@
 1. Install scripts
 
-2. [Create schema](Create schema]
+2. [Create schema](Create schema)
 
 3. [Create ACL](Create ACL)
 
