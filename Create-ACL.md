@@ -5,8 +5,8 @@ Sample script:
 ```sql
 DECLARE
 
- l_filename varchar2(200) := 'drive_schema_all.xml';
- l_schema varchar2(200) := 'DRIVE_SCHEMA';
+ l_filename varchar2(200) := 'google_all_connections.xml';
+ l_schema varchar2(200) := 'GOOGLE';
 
 BEGIN
 
