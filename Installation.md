@@ -2,6 +2,8 @@
 
 2. [Create ACL](Create ACL)
 
+3. [Create an Oracle Wallet](Create wallet)
+
 3. [Install PL/JSON](Install PLJSON)
 
 4. [Install this API](Install PLGAPI)
