@@ -1,9 +1,9 @@
-1. Install scripts
+1. [Create schema](Create schema)
 
-2. [Create schema](Create schema)
+2. [Create ACL](Create ACL)
 
-3. [Create ACL](Create ACL)
+3. [Install PL/JSON](Install PLJSON)
 
-4. [Install PL/JSON](Install PLJSON)
+4. [Install this API](Install PLGAPI)
 
 5. Set up your project in the Google API Console
