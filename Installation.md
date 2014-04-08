@@ -9,3 +9,5 @@
 4. [Install this API](Install PLGAPI)
 
 5. [Set up your project in the Google API Console](Add Project to Google API Console)
+
+7. [Set-client-id-and-client-secret](Set-client-id-and-client-secret)
