@@ -11,3 +11,5 @@
 5. [Set up your project in the Google API Console](Add Project to Google API Console)
 
 7. [Set GAPI_AUTH parameters](Set GAPI_AUTH parameters)
+
+8. [Install sample application](Install sample application)
