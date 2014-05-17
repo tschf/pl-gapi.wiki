@@ -5,39 +5,51 @@ Sample script:
 ```sql
 DECLARE
 
- l_filename varchar2(200) := 'google_all_connections.xml';
+ l_filename varchar2(200) := 'googleapis.com.xml';
  l_schema varchar2(200) := 'GOOGLE';
 
 BEGIN
 
-        BEGIN
-            DBMS_NETWORK_ACL_ADMIN.DROP_ACL(
-                acl => l_filename
-            );
-
-  EXCEPTION WHEN OTHERS THEN
-      NULL; -- ACL does not exist yet
- END;
-
-        DBMS_NETWORK_ACL_ADMIN.CREATE_ACL(
-              acl           => l_filename
-            , description   => 'All requests to test utl_http'
-            , principal     => l_schema -- schema name
-            , is_grant      => TRUE
-            , privilege     => 'connect'
+    BEGIN
+        DBMS_NETWORK_ACL_ADMIN.DROP_ACL(
+            acl => l_filename
         );
 
-        DBMS_NETWORK_ACL_ADMIN.ADD_PRIVILEGE(
-              acl       => l_filename
-            , principal => l_schema -- schema name
-            , is_grant  => TRUE
-            , privilege => 'resolve'
-        );
+    EXCEPTION WHEN OTHERS THEN
+        NULL; -- ACL does not exist yet
+    END;
 
-        DBMS_NETWORK_ACL_ADMIN.ASSIGN_ACL(
-              acl   =>l_filename
-            , host  => '*'
-        );
+    DBMS_NETWORK_ACL_ADMIN.CREATE_ACL(
+          acl           => l_filename
+        , description   => 'All requests to test utl_http'
+        , principal     => l_schema -- schema name
+        , is_grant      => TRUE
+        , privilege     => 'connect'
+    );
+
+    DBMS_NETWORK_ACL_ADMIN.ADD_PRIVILEGE(
+          acl       => l_filename
+        , principal => l_schema -- schema name
+        , is_grant  => TRUE
+        , privilege => 'resolve'
+    );
+
+    DBMS_NETWORK_ACL_ADMIN.ASSIGN_ACL(
+          acl           => l_filename
+        , host          => 'www.googleapis.com'
+        , lower_port    => 443
+    );
+    
+    DBMS_NETWORK_ACL_ADMIN.ASSIGN_ACL(
+        acl             => l_filename
+      , host            => 'accounts.google.com'
+      , lower_port      => 443
+  );
+  
+  
 END;
+/
+
+commit;
 /
 ```
