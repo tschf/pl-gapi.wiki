@@ -10,4 +10,4 @@ In the dialog that appears, leave Application Type as "Web Application". This pr
 
 Authorized Redirect URI needs to be constructed as follows:
 
-Protocol://ApexServer/SchemaName.GAPI_AUTH.CALLBACK. So, in my local environment, I access apex through the server http://example.com, and I have a schema set up with the name GOOGLE. This gives me a redirect URI (as pictured above) of: http://example.com/GOOGLE.GAPI_AUTH.CALLBACK
+Protocol://ApexUrl/SchemaName.GAPI_AUTH.CALLBACK. So, in my local environment, I access apex through the server http://example.com/apex, and I have a schema set up with the name GOOGLE. This gives me a redirect URI (as pictured above) of: http://example.com/apex/GOOGLE.GAPI_AUTH.CALLBACK
