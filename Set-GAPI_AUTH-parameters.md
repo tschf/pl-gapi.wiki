@@ -8,8 +8,8 @@ Go to the APIs & auth tab, then to Credentials.
 
 Set the following parameters:
 
-GAPI_AUTH.G_CLIENT_ID - to the value next to "1-"
-GAPI_AUTH.G_CLIENT_SECRET - to the value next to "2-"
+* GAPI_AUTH.G_CLIENT_ID - to the value next to "1-" 
+* GAPI_AUTH.G_CLIENT_SECRET - to the value next to "2-"
 
 ###Optionally, set redirect URL
 
