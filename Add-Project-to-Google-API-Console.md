@@ -4,5 +4,10 @@
 
 2. Create a client ID, by navigating to APIS & Auth, then selecting the Credentials node, then click the Create New Client ID button
 
-    Leave Application Type as the default: 'Web Application
-Specify the Authorized redirect URI as: _apex_url_/GOOGLE.GAPI_AUTH.CALLBACK. E.g. if my apex URL was: http://example.com/apex/ and the name of my schema was GOOGLE I would specify: http://example.com/apex/GOOGLE.GAPI_AUTH.CALLBACK
+    ![](https://raw.github.com/trent-/pl-gapi/master/doc/images/create%20project/2_project_settings.png)
+
+In the dialog that appears, leave Application Type as "Web Application". This project doesn't use JavaScript origins, so no need to change anything there.
+
+Authorized Redirect URI needs to be constructed as follows:
+
+Protocol://ApexServer/SchemaName.GAPI_AUTH.CALLBACK. So, in my local environment, I access apex through the server http://example.com, and I have a schema set up with the name GOOGLE. This gives me a redirect URI (as pictured above) of: http://example.com/GOOGLE.GAPI_AUTH.CALLBACK
