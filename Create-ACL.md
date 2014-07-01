@@ -5,8 +5,8 @@ Sample script:
 ```sql
 DECLARE
 
- l_filename varchar2(200) := 'googleapis.com.xml';
- l_schema varchar2(200) := 'GOOGLE';
+ l_filename varchar2(30) := 'googleapis.com.xml';
+ l_schema varchar2(20) := apex_application.g_flow_schema_owner;
 
 BEGIN
 
