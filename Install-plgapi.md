@@ -8,7 +8,7 @@ sqlplus schema/password@//example.com/orcl
 Zip method:
 ```shell
 wget https://github.com/trent-/pl-gapi/archive/master.zip -O plgapi.zip
-unzip plgapi.zip -d pl-gapi
+unzip plgapi.zip
 cd pl-gapi
 sqlplus schema/password@//example.com/orcl
 @install.sql
