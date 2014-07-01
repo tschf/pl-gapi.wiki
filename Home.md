@@ -4,4 +4,4 @@ Welcome to the pl-gapi wiki!
 
 [Authorization](https://github.com/trent-/pl-gapi/wiki/Authorization)
 
-[Usage](https://github.com/trent-/pl-gapi/wiki/Authorization)
+[Usage](https://github.com/trent-/pl-gapi/wiki/Usage)
