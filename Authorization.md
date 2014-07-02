@@ -1,3 +1,5 @@
+### Overview
+
 Assumes installation steps have been completed.
 
 All of the authorization logic is encapsulated in the gapi_auth package. You should start the authorization process by redirecting to the procedure: begin_auth. As well as passing in the parameters:
@@ -22,3 +24,22 @@ Before saving this somewhere, it's necessary to restore it to its original form.
 e.g. :GOOGLE_REFRESH_TOKEN := UTL_I18N.UNESCAPE_REFERENCE(:GOOGLE_REFRESH_TOKEN);
 
 For full documentation on how OAuth 2.0 authorization works, I recommend reading the Google documentation: https://developers.google.com/accounts/docs/OAuth2WebServer
+
+### Refresh Token
+
+1. Create a hidden item to store your scope in. For example, GAPI_DRIVE_FILE has defined: g_scope_full. So create a hidden item with the source type set as: PL/SQL Expression; and the source value or expression as: gapi_drive_file.g_scope_full
+
+2. Create a button with the action when click defined as Redirect to URL and the URL target as: &OWNER..GAPI_AUTH.BEGIN_AUTH?p_scope=&P0_SCOPE.&p_return_app=&APP_ID.&p_return_page=&APP_PAGE_ID.&p_session=&APP_SESSION.&p_item_for_refresh_token=GOOGLE_REFRESH_TOKEN
+
+3. Create a process that un-escapes the returned refresh token. 
+
+```
+:GOOGLE_REFRESH_TOKEN := utl_i18n.UNESCAPE_REFERENCE(:GOOGLE_REFRESH_TOKEN);
+```
+### Access Token
+
+It's probably worth refreshing the access token each time you call the API (or calculate when it needs to be refreshed)
+
+```
+:GOOGLE_ACCESS_TOKEN := gapi_auth.get_access_token(:GOOGLE_REFRESH_TOKEN);
+```
