@@ -1,4 +1,4 @@
-Download the certificate chain
+### Download the certificate chain
 
 Go to https://www.googleapis.com/ and go to menu option: Tools, Page info
 
@@ -16,9 +16,9 @@ Specify the export type as: Base64-encoded ASCII, certificate chain (required if
 
 ![](https://raw.github.com/trent-/pl-gapi/master/doc/images/create%20wallet/8_confirm_save.png)
 
-Installing the certificate chain
+### Installing the certificate chain
 
-Oracle XE
+#### Oracle XE
 
 If you are on express edition, Oracle Wallet Manager (owm) is not available, so you will need to use command line tools to create and import the wallet specified above.
 
@@ -29,7 +29,7 @@ cd /u01/app/oracle/wallet
 openssl pkcs12 -export -in googleapis.com.cert -out ewallet.p12 -nokeys
 ```
 
-Oracle 11g
+#### Oracle 11g
 
 Log into the server and launch Oracle Wallet Manager (owm)
 
