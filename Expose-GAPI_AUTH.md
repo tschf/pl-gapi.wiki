@@ -8,13 +8,3 @@ Depending on your environment, you may need to perform some additional steps to 
 
 http://daust.blogspot.com.au/2006/04/xe-calling-stored-procedures.html
 https://community.oracle.com/thread/2320336
-
-or if you are using Oracle Rest Data Services (ORDS) (Formerly, Apex Listener), in your listener config (e.g: /etc/tomcat6/apex/default.xml) update the entries: 
-
-* \<entry key="security.requestValidationFunction"/\> -- removing the function WWV_FLOW_EPG_INCLUDE_MOD_LOCAL
-* \<entry key="security.inclusionList"\>GOOGLE.GAPI_AUTH.CALLBACK\</entry\> -- adding our callback procedure.
-
-```xml
-<entry key="security.inclusionList">GOOGLE.GAPI_AUTH.CALLBACK</entry>
-<entry key="security.requestValidationFunction"/>
-```
