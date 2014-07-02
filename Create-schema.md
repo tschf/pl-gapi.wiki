@@ -1,4 +1,8 @@
+Create a schema if you do not have one in mind
+
 ```SQL
-create user google identified by google;
-grant connect,resource to google;
+create user <user> identified by <password>;
+grant create session to <user>;
+grant create type to <user>;
+grant create procedure to <user>;
 ```
