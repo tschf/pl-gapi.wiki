@@ -1,7 +1,8 @@
 In the package body of GAPI, set the wallet information:
 
 Path: g_wallet_path
-Passowrd: g_Wallet_password
+
+Password: g_wallet_password
 
 e.g.
 
