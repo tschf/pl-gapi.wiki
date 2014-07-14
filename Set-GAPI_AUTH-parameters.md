@@ -4,7 +4,7 @@ In the Google API Console: https://code.google.com/apis/console
 
 Go to the APIs & auth tab, then to Credentials.
 
-![](https://raw.github.com/trent-/pl-gapi/master/doc/images/auth%20params/1_client_id_secret.png)
+![](images/auth%20params/1_client_id_secret.png)
 
 Set the following parameters:
 
