@@ -20,7 +20,6 @@ create or replace function wwv_flow_epg_include_mod_local(
 return boolean
 is
 begin
-    return false; -- remove this statement when you modify this function
     --
     -- Administrator note: the procedure_name input parameter may be in the format:
     --
