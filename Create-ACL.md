@@ -2,7 +2,7 @@ To be able to perform http(s) requests, a network ACL needs to be associated to 
 
 Sample script:
 
-```sql
+```plsql
 DECLARE
 
  l_filename varchar2(30) := 'googleapis.com.xml';
